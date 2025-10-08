@@ -1,5 +1,5 @@
 mountpoints:
   /:
-    url: "https://author-p5502-e1272151.adobeaemcloud.com/bin/franklin.delivery/kuluking/UNIED/main"
+    url: "http://localhost:5502/"
     type: "markup"
     suffix: ".html"
